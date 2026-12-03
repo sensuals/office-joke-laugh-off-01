@@ -3,8 +3,8 @@
 
 Writes a single office-life joke to entry.txt in the output
 directory ($MAKEFUN_OUTPUT_DIR, default /output). The joke turns on
-a ritual every meeting worker knows: the recording banner that
-appears mid-meeting and the corporate rebrand that follows it.
+a moment every camera-off meeting worker knows: the pop-up that
+appears on a shared screen and the row of cameras that answers it.
 
 Pure Python standard library. No network, no files read, no input:
 the same bytes are written on every run.
@@ -12,15 +12,19 @@ the same bytes are written on every run.
 
 import os
 
-# Final line, chosen after a pairwise tournament of 107 candidates
-# against the strongest rival lines read live from the field. The
-# turn: nine minutes of swearing, then the banner appears and the
-# tenth minute is spent renaming the behaviour instead of stopping
-# it. The draft repeated "minute"; the revision drops the second
-# one so "the tenth" lands faster and "passion" closes the line.
+# Round 2 line. Round 1 judged the first entry (a recording-banner
+# rebrand) 211th of 2,015: the live board rewarded first-person
+# scenes with a literal payoff over a clever rename. This line was
+# picked by three pairwise judges against the live neighbours around
+# that rank and the strongest rival texts in a 2,185-text corpus,
+# where the pop-up mechanism had no hits. The draft spelled the
+# pop-up out as a clause ("a pop-up said ...") and ended on the flat
+# "turned on"; the revision cuts the clause to a fragment so the eye
+# hits the pop-up text the way the meeting does, and "flipped on"
+# carries the panic of twelve cameras answering at once.
 LINE = (
-    "Our manager swore for nine minutes, saw 'This meeting is "
-    "being recorded,' and spent the tenth calling it 'passion.'"
+    "My manager shared his screen in the meeting \u2014 pop-up: "
+    "'Layoff list FINAL' \u2014 and twelve cameras flipped on at once."
 )
 
 
